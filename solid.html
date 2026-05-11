@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOLIDGOLD MULTI RESOURCES CORP. | Company Profile</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Segoe UI', Roboto, sans-serif;
+            scroll-behavior: smooth;
+        }
+        .section-bg {
+            background-color: #f8fafc;
+        }
+        .text-gold {
+            color: #b48608;
+        }
+        .bg-gold {
+            background-color: #b48608;
+        }
+        .border-gold {
+            border-color: #b48608;
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1e3a8a',
+                        gold: '#b48608',
+                    },
+                    fontFamily: {
+                        sans: ['Segoe UI', 'Roboto', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="text-gray-800 bg-white">
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-white shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <h1 class="text-xl font-bold text-primary">SOLIDGOLD</h1>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#about" class="hover:text-gold transition">About Us</a>
+                    <a href="#products" class="hover:text-gold transition">Products</a>
+                    <a href="#clients" class="hover:text-gold transition">Clients</a>
+                    <a href="#projects" class="hover:text-gold transition">Projects</a>
+                    <a href="#contact" class="hover:text-gold transition">Contact</a>
+                </div>
+                <div class="md:hidden">
+                    <button id="menuToggle" class="text-gray-700">
+                        <i class="fa fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobileMenu" class="hidden md:hidden bg-white border-t">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="#about" class="block px-3 py-2 hover:text-gold">About Us</a>
+                <a href="#products" class="block px-3 py-2 hover:text-gold">Products</a>
+                <a href="#clients" class="block px-3 py-2 hover:text-gold">Clients</a>
+                <a href="#projects" class="block px-3 py-2 hover:text-gold">Projects</a>
+                <a href="#contact" class="block px-3 py-2 hover:text-gold">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-r from-primary/90 to-primary text-white py-20">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <h2 class="text-[clamp(2rem,5vw,4rem)] font-bold mb-4">SOLIDGOLD MULTI RESOURCES CORP.</h2>
+            <p class="text-xl mb-8 text-gray-100">Homemaster Iloilo Specialist | 20 Years of Excellence</p>
+            <a href="#about" class="bg-gold hover:bg-gold/90 text-white px-8 py-3 rounded-lg font-semibold transition">
+                Learn More
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 section-bg">
+        <div class="max-w-7xl mx-auto px-4">
+            <h3 class="text-[clamp(1.5rem,3vw,2.5rem)] font-bold text-center mb-16 text-primary">About Us</h3>
+            
+            <div class="grid md:grid-cols-2 gap-12 items-center mb-16">
+                <div>
+                    <h4 class="text-2xl font-semibold mb-4">Company Overview</h4>
+                    <p class="mb-4 leading-relaxed">
+                        Established with 20 years of business experience, Solidgold Multi Resources Corporation is a trusted supplier and service provider based in Iloilo. We have grown to a team of 120 dedicated professionals, serving clients across Western Visayas and beyond.
+                    </p>
+                    <p class="mb-6 leading-relaxed">
+                        We specialize in high-quality construction materials, furniture, fixtures, interior design solutions, and window treatments — delivering quality, durability, and style for every project.
+                    </p>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="bg-white p-4 rounded-lg shadow-sm text-center">
+                            <span class="text-3xl font-bold text-gold">20+</span>
+                            <p>Years in Business</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg shadow-sm text-center">
+                            <span class="text-3xl font-bold text-gold">120+</span>
+                            <p>Employees</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="rounded-xl overflow-hidden shadow-lg">
+                    <img src="https://p16-flow-sign-sg.ciciai.com/ocean-cloud-tos-sg/pdf/5506d8cb9d5792c4395bcc8983e17c87_1_1200.jpg~tplv-0es2k971ck-resize-crop:620:163:1115:683:495:520.jpeg" alt="Company Overview" class="w-full h-auto">
+                </div>
+            </div>
+
+            <!-- Team -->
+            <h4 class="text-2xl font-semibold mb-8 text-center">Our Leadership Team</h4>
+            <div class="grid md:grid-cols-2 gap-8 max-w-3xl mx-auto">
+                <div class="bg-white rounded-xl shadow-md p-6 text-center">
+                    <img src="https://p16-flow-sign-sg.ciciai.com/ocean-cloud-tos-sg/pdf/5506d8cb9d5792c4395bcc8983e17c87_2_1200.jpg~tplv-0es2k971ck-resize-crop:452:77:739:514:287:437.jpeg" alt="Janet P. Cembrano" class="w-40 h-40 object-cover rounded-full mx-auto mb-4">
+                    <h5 class="text-xl font-bold">Janet P. Cembrano</h5>
+                    <p class="text-gray-600">Chief Operating Officer</p>
+                </div>
+                <div class="bg-white rounded-xl shadow-md p-6 text-center">
+                    <img src="https://p16-flow-sign-sg.ibyteimg.com/ocean-cloud-tos-sg/pdf/5506d8cb9d5792c4395bcc8983e17c87_2_1200.jpg~tplv-0es2k971ck-resize-crop:795:72:1081:508:286:436.jpeg" alt="Jennifer Jeanette Cembrano-Fernandez" class="w-40 h-40 object-cover rounded-full mx-auto mb-4">
+                    <h5 class="text-xl font-bold">Jennifer Jeanette Cembrano-Fernandez</h5>
+                    <p class="text-gray-600">General Manager & Principal Interior Designer</p>
+                </div>
+            </div>
+
+            <!-- Affiliates -->
+            <div class="mt-12 text-center">
+                <h4 class="text-xl font-semibold mb-4">Our Brands & Affiliates</h4>
+                <div class="flex flex-wrap justify-center gap-6">
+                    <span class="px-4 py-2 bg-white rounded-full shadow-sm">Evergold Builders</span>
+                    <span class="px-4 py-2 bg-white rounded-full shadow-sm">Homemaster</span>
+                    <span class="px-4 py-2 bg-white rounded-full shadow-sm">Sales Center</span>
+                    <span class="px-4 py-2 bg-white rounded-full shadow-sm">Jennifer Interior Design</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="py-20">
+        <div class="max-w-7xl mx-auto px-4">
+            <h3 class="text-[clamp(1.5rem,3vw,2.5rem)] font-bold text-center mb-16 text-primary">Our Products</h3>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition">
+                    <img src="https://p16-flow-sign-sg.ciciai.com/ocean-cloud-tos-sg/pdf/5506d8cb9d5792c4395bcc8983e17c87_3_1200.jpg~tplv-0es2k971ck-resize-crop:182:234:442:613:260:379.jpeg" alt="Window Treatments" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h4 class="text-xl font-bold mb-2">Window Treatments</h4>
+                        <ul class="list-disc list-inside text-gray-600 space-y-1 text-sm">
+                            <li>Wallpapers</li>
+                            <li>Vertical Blinds (PVC / Fabric)</li>
+                            <li>Horizontal Blinds (Blackout / Sunscreen)</li>
+                            <li>Roman Shades</li>
+                            <li>Curtains & Accessories</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition">
+                    <div class="p-6">
+                        <h4 class="text-xl font-bold mb-2">Furniture & Fixtures</h4>
+                        <ul class="list-disc list-inside text-gray-600 space-y-1 text-sm">
+                            <li>Upholstery Fabrics</li>
+                            <li>Office Furniture (Standard & Customized)</li>
+                            <li>Modular Cubicles & Workstations</li>
+                            <li>Monobloc Chairs & Tables</li>
+                            <li>Home Furniture & Decors</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition">
+                    <div class="p-6">
+                        <h4 class="text-xl font-bold mb-2">Construction Materials</h4>
+                        <p class="text-gray-600 text-sm">
+                            Complete range of quality construction materials for residential, commercial, and institutional projects — sourced from trusted manufacturers.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Clients Section -->
+    <section id="clients" class="py-20 section-bg">
+        <div class="max-w-7xl mx-auto px-4">
+            <h3 class="text-[clamp(1.5rem,3vw,2.5rem)] font-bold text-center mb-16 text-primary">Our Clients</h3>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Corporate & Private -->
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <h4 class="text-xl font-bold mb-4 text-gold">Corporate & Private</h4>
+                    <ul class="space-y-1 text-sm text-gray-700">
+                        <li>Armix Copier and Rentals</li>
+                        <li>BC Enterprises</li>
+                        <li>CRH Manpower Services</li>
+                        <li>Flour Bakery + Brunch Cafe</li>
+                        <li>Henann Group of Companies</li>
+                        <li>Iloilo Doctors Hospital</li>
+                        <li>J7 Plaza Hotel / Premier Hotel</li>
+                        <li>Reyes Tacandong & Co.</li>
+                        <li>St. Paul’s Hospital / University</li>
+                        <li>Urban Table / Bluejay Coffee</li>
+                    </ul>
+                </div>
+
+                <!-- Government -->
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <h4 class="text-xl font-bold mb-4 text-gold">Government</h4>
+                    <ul class="space-y-1 text-sm text-gray-700">
+                        <li>Bureau of Internal Revenue</li>
+                        <li>Commission on Audit</li>
+                        <li>DPWH / DILG / DAR</li>
+                        <li>NEDA / NHA / NIA</li>
+                        <li>Philippine Carabao Center</li>
+                        <li>Local Government Units: Passi, San Enrique, Tapaz, Pavia, Tigbauan</li>
+                    </ul>
+                </div>
+
+                <!-- Educational -->
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <h4 class="text-xl font-bold mb-4 text-gold">Educational</h4>
+                    <ul class="space-y-1 text-sm text-gray-700">
+                        <li>Iloilo Science and Technology University</li>
+                        <li>West Visayas State University & Medical Center</li>
+                        <li>Philippine Science High School</li>
+                        <li>University of Iloilo</li>
+                        <li>West Visayas College of Science & Technology</li>
+                    </ul>
+                </div>
+            </div>
+
+            <p class="text-center mt-10 text-gray-600 italic">
+                * We also collaborate with various Architects and Interior Designers across the region.
+            </p>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20">
+        <div class="max-w-7xl mx-auto px-4">
+            <h3 class="text-[clamp(1.5rem,3vw,2.5rem)] font-bold text-center mb-16 text-primary">Featured Projects</h3>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Institutional -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden">
+                    <img src="https://p16-flow-sign-sg.ciciai.com/ocean-cloud-tos-sg/pdf/5506d8cb9d5792c4395bcc8983e17c87_5_1200.jpg~tplv-0es2k971ck-resize-crop:82:112:563:357:481:245.jpeg" alt="Municipality of Tapaz" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <h5 class="font-bold text-lg">Municipality of Tapaz, Capiz</h5>
+                        <p class="text-sm text-gray-600">Meeting Tables & Chairs</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-md overflow-hidden">
+                    <img src="https://p16-flow-sign-sg.ciciai.com/ocean-cloud-tos-sg/pdf/5506d8cb9d5792c4395bcc8983e17c87_6_1200.jpg~tplv-0es2k971ck-resize-crop:266:233:877:587:611:354.jpeg" alt="BIR Molo
